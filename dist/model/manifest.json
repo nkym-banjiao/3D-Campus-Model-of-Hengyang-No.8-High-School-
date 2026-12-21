@@ -1,0 +1,88 @@
+{
+  "file": "HY8_Campus_V8_2.blend",
+  "bytes": 182589778,
+  "sha256": "f47617d809795253cebd0c2cf8f9888f3cf821c7c08dcca0d2f7d2189ffa91ea",
+  "compression": "none",
+  "parts": [
+    {
+      "name": "HY8_Campus_V8_2.blend.001",
+      "size": 11995063,
+      "sha256": "a39c57c600a1e0e6091b4b48a3ff21360d8b782890e3c1a6ba6b3f3708431c7b"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.002",
+      "size": 11888896,
+      "sha256": "7533f7d51474a0fdc4134a478bfcc681f89af04e85f488db83fa274278f85b68"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.003",
+      "size": 11777857,
+      "sha256": "1b096220be6c73935b83c6c603366c7517408f32c9e52b079887d228d0503d1b"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.004",
+      "size": 11892153,
+      "sha256": "7e7da1a24325dfacd72932d7c8e961692db3bacf70e90940dd9823328e48d4ae"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.005",
+      "size": 11954139,
+      "sha256": "cf06fe7cfc0d20bf58c8b02c38053a6ef862eff223cebc3c211ce78352ddcd3d"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.006",
+      "size": 12000000,
+      "sha256": "25b1ed398bed0cce47de4d60996980424b216e9b1cc05994abd5f9d9216c54cc"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.007",
+      "size": 11866256,
+      "sha256": "0e1bbad9164ea3cc5a2dab96da7bb6ba4b8894e2a2b14a1c0627a0727c793ca4"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.008",
+      "size": 12000000,
+      "sha256": "10d6686e2ecf35ce216a398170efa003d6c8248a5967d2f65e65d8c999b4a508"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.009",
+      "size": 11966446,
+      "sha256": "dbc82e633d93cb5408539d0d8ad5a68d65d5a1f9b6e05c2e5fec469af4c11023"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.010",
+      "size": 11994096,
+      "sha256": "d8b0ab26499bb9e497852f8edc04e8f41619e935e0ac9b5be663b95786765375"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.011",
+      "size": 11999958,
+      "sha256": "e6f27790cb6f4ba16caf71944ed2e8c689edaef33508b6cea0a0dc34b3890741"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.012",
+      "size": 11999956,
+      "sha256": "4eaf10d5a16c87cd7a7eb03a4ad44eda499e04331744ebcd0f459907dafdf8bb"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.013",
+      "size": 12000132,
+      "sha256": "af51a5270664768dcbc35c8b5d4fa73b9da5ffc9c7b4c8d66716a6c174180470"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.014",
+      "size": 11992900,
+      "sha256": "c63e9264ab6ebc317681899af08b1b3164259950c51266f02aebef1d8090f133"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.015",
+      "size": 11999668,
+      "sha256": "307365453750638a7dbd67cb5d87982a3b14ccb8b8463ebcb26bb9ed1235f5fd"
+    },
+    {
+      "name": "HY8_Campus_V8_2.blend.016",
+      "size": 3262258,
+      "sha256": "e57562335f9ebdc01d2b11888e7423bc55033b8fe241eafb69251538884768f6"
+    }
+  ]
+}

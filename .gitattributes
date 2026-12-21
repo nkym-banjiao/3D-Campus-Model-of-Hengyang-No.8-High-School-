@@ -1,0 +1,5 @@
+* -text
+*.png binary
+*.jpg binary
+dist/model/*.blend.* binary
+dist/web/*.gz.* binary
