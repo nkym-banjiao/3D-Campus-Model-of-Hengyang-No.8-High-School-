@@ -1,8 +1,12 @@
 # 衡阳市第八中学校园建模 · V8.2
 
+**[进入校园 · 在线漫游 ↗](https://nkym-banjiao.github.io/3D-Campus-Model-of-Hengyang-No.8-High-School-/)**　·　[离线下载与打开](#下载与打开)　·　[操作指南](#校园漫游)
+
+点「进入校园」自由探索，也可以直接选「跑饭路线」。首次进入约需加载 97 MB，无需登录或安装 Blender。建议用开启图形加速的桌面浏览器。触屏设备可用左侧摇杆移动、右侧滑动环视。
+
 根据公开的音视频资料整理的衡阳八中三维校园。可以从图书馆前走进校园，沿跑饭路线穿过办公楼与图书馆之间的通道，也可以在 Blender 中继续修改建筑、植被和材质。
 
-![图书馆校道，Blender Cycles 渲染](V8_2_建模工作稿/05_交付/图书馆校道_V8_2.png)
+[![图书馆校道，点击进入在线漫游](V8_2_建模工作稿/05_交付/图书馆校道_V8_2.png)](https://nkym-banjiao.github.io/3D-Campus-Model-of-Hengyang-No.8-High-School-/)
 
 ## 下载与打开
 
@@ -34,6 +38,7 @@
 
 ## 继续开发
 
+- [在线版发布分支](https://github.com/nkym-banjiao/3D-Campus-Model-of-Hengyang-No.8-High-School-/tree/gh-pages)包含首页、加载器及场景分块。GitHub Pages 从该分支的根目录发布。
 - [工程说明](DEVELOPMENT.md)涵盖修改模型、还原校验、重新导出网页和本地测试。
 - [模型导出与场景检查脚本](V8_2_建模工作稿/02_源工程)包含几何导出、路线采样、材质打包和校验工具。
 - [Three.js 网页源码](V8_2_建模工作稿/04_网站)包含地图、交互、渲染与行走逻辑。
