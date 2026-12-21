@@ -1,6 +1,7 @@
 #load.landing{--edge:clamp(26px,6.1vw,132px);z-index:30;display:flex;flex-direction:column;overflow:auto;gap:32px;padding:max(4.5vh,env(safe-area-inset-top)) var(--edge) max(4.3vh,env(safe-area-inset-bottom));background-color:#18302b;background-image:linear-gradient(0deg,rgba(7,24,24,.86),rgba(12,31,29,.18) 52%,rgba(6,25,26,.04) 76%,rgba(6,25,26,.37)),linear-gradient(90deg,rgba(4,28,27,.58),transparent 72%),url("./assets/library.jpg");background-position:54% center;background-size:cover;color:#fffdf5}
 .landing .mast,.mast span,.mast a,.landing footer,.caption,.progress,#choose,.kicker{display:flex;align-items:center}
 .mast,.landing footer,.progress{justify-content:space-between}
+#load.landing .mast{transform:none;position:static;max-width:none;width:100%;padding:0!important;flex:none;text-shadow:0 1px 6px #09262680}
 .mast span{font-weight:600;letter-spacing:2.5px;font-size:17px;gap:13px}
 .mast .mark{width:46px;height:auto;color:#ffe5a9}
 .mast b{font:12px Arial;letter-spacing:1.4px;border-left:1px solid #fff8;padding-left:15px;color:#fff}
