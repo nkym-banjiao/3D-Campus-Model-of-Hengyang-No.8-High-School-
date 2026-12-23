@@ -1,4 +1,4 @@
-"""Reassemble the two V8.2 binary assets. Standard library only. No network."""
+"""Reassemble the two V9 binary assets. Standard library only. No network."""
 import argparse
 import gzip
 import hashlib
@@ -8,7 +8,8 @@ import shutil
 import tempfile
 
 ROOT = Path(__file__).resolve().parent
-FILES = {'model':'HY8_Campus_V8_2.blend', 'web':'衡阳八中_V8_2_校园漫游.html'}
+FILES = {'model': 'HY8_Campus_V9.blend', 'web': '衡阳八中_V9_校园漫游.html'}
+
 
 def digest(path):
     h = hashlib.sha256()
@@ -17,9 +18,10 @@ def digest(path):
             h.update(block)
     return h.hexdigest()
 
+
 def restore(key, check):
     folder = ROOT / 'dist' / key
-    info = json.loads((folder/'manifest.json').read_text(encoding='utf-8'))
+    info = json.loads((folder / 'manifest.json').read_text(encoding='utf-8'))
     target = ROOT / FILES[key]
     if info['file'] != target.name:
         raise ValueError('Unexpected output name')
@@ -38,8 +40,8 @@ def restore(key, check):
                     raise ValueError(f'Invalid file: {path}')
                 with path.open('rb') as src:
                     shutil.copyfileobj(src, combined, 1024 * 1024)
-        if key=='web':
-            with gzip.open(intermediate,'rb') as src, output.open('xb') as dst:
+        if key == 'web':
+            with gzip.open(intermediate, 'rb') as src, output.open('xb') as dst:
                 shutil.copyfileobj(src, dst, 1024 * 1024)
         else:
             intermediate.rename(output)
@@ -50,6 +52,7 @@ def restore(key, check):
                 raise FileExistsError(target)
             output.rename(target)
         print('Verified:', target.name, info['bytes'])
+
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
