@@ -1,4 +1,4 @@
-"""Reassemble the two V9 binary assets. Standard library only. No network."""
+"""Reassemble the two V10 binary assets. Standard library only. No network."""
 import argparse
 import gzip
 import hashlib
@@ -8,7 +8,7 @@ import shutil
 import tempfile
 
 ROOT = Path(__file__).resolve().parent
-FILES = {'model': 'HY8_Campus_V9.blend', 'web': '衡阳八中_V9_校园漫游.html'}
+FILES = {'model': 'HY8_Campus_V10.blend', 'web': '衡阳八中_V10_校园漫游.html'}
 
 
 def digest(path):
